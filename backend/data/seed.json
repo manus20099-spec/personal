@@ -1,0 +1,30 @@
+{
+  "profile": {
+    "id": "main",
+    "displayName": "Muhammad Anus",
+    "role": "Creative Developer / Web Developer",
+    "tagline": "I build playful experiences on the web.",
+    "introduction": "I like turning thoughtful ideas into useful applications and curious browser experiments. This workshop is where design meets code.",
+    "location": "Karachi, Pakistan",
+    "github": "https://github.com/manus20099-spec",
+    "email": "",
+    "skills": ["JavaScript", "TypeScript", "React", "Node.js", "MongoDB", "CSS", "Creative Coding", "API Design"]
+  },
+  "projects": [
+    {
+      "slug": "glyphlab", "title": "GlyphLab", "index": "01", "category": "KINETIC TYPOGRAPHY", "summary": "A little playground for big letters.", "description": "A browser-based kinetic type studio with editable words, animated presets, duration and color controls, saveable settings, and exportable CSS snippets.", "technologies": ["JavaScript", "CSS Animations", "Web APIs"], "route": "/lab/glyphlab", "status": "live", "accent": "#df9eff", "media": [], "highlights": ["Editable live typography", "Six animated styles", "Save and export presets"]
+    },
+    {
+      "slug": "pattern-playground", "title": "Pattern Playground", "index": "02", "category": "CREATIVE CODING", "summary": "A canvas that has a mind of its own.", "description": "Play with particles, orbit systems and geometric compositions in a responsive canvas, then export an image of your creation.", "technologies": ["Canvas 2D", "JavaScript", "Animation"], "route": "/lab/pattern-playground", "status": "live", "accent": "#ffbf47", "media": [], "highlights": ["Three visual systems", "Interactive controls", "PNG export"]
+    },
+    {
+      "slug": "flowboard", "title": "Flowboard", "index": "03", "category": "PRODUCTIVITY APPLICATION", "summary": "Get ideas out of your head, into motion.", "description": "A lightweight Kanban product with private anonymous boards, task creation, priority, progress tracking, and server-side persistence.", "technologies": ["Node.js", "REST API", "MongoDB-ready", "JavaScript"], "route": "/apps/flowboard", "status": "live", "accent": "#fc6d5e", "media": [], "highlights": ["Private token-protected boards", "Persistent task CRUD", "Accessible task controls"]
+    }
+  ],
+  "experiments": [
+    {"slug": "glyphlab", "name": "GlyphLab", "description": "Make the alphabet misbehave.", "type": "typography", "route": "/lab/glyphlab", "presets": [{"id":"bounce", "name":"Bounce", "settings":{"effect":"bounce","duration":900}}, {"id":"rise", "name":"Rise", "settings":{"effect":"rise","duration":900}}]},
+    {"slug": "pattern-playground", "name": "Pattern Playground", "description": "Draw with mathematics and motion.", "type": "canvas", "route": "/lab/pattern-playground", "presets": [{"id":"orbit", "name":"Orbit", "settings":{"mode":"orbit","count":90}}, {"id":"flow", "name":"Flow", "settings":{"mode":"flow","count":110}}]}
+  ],
+  "messages": [],
+  "boards": []
+}
